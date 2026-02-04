@@ -1,1 +1,1 @@
-# Kinjal2006
+Heyy, I'm Kinjal Patani. I'm a passionate Cybersecurity and Digital Forensics student, focused on learning how to protect systems, investigate cybercrimes, and analyze digital evidence.I enjoy working on practical projects, learning new technologies, and building skills that contribute to safer digital environments. I’m motivated to grow as a security professional and explore new opportunities in the cyber world.
